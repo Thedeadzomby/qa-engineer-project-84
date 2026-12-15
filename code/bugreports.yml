@@ -1,0 +1,15 @@
+---
+- summary: |
+    Страница логина недоступна, сервер возвращает ошибку 404
+  environment: |
+    Google Chrome 131.0.6778.140 (Official Build) (64-bit)
+    Windows 11
+    URL: https://web-testing-phase-testing-system-10575648.evaluator2-3.hexlet.io/
+  steps-to-reproduce: |
+    1. Открыть страницу https://web-testing-phase-testing-system-10575648.evaluator2-3.hexlet.io/
+    2. Открыть страницу https://web-testing-phase-testing-system-10575648.evaluator2-3.hexlet.io/api/login
+  expected-result: |
+    Открывается страница логина с формой ввода логина и пароля
+  actual-result: |
+    Сервер возвращает ответ 404 Not Found с текстом "404 page not found"
+
