@@ -6,8 +6,8 @@
   prerequisites: |
     Открыта страница логина
   test-data: |
-    Логин = Theundead
-    Пароль = qwerty
+    Логин = ilona
+    Пароль = password
   steps:
     - Ввести логин
     - Ввести пароль
@@ -22,8 +22,8 @@
   prerequisites: |
     Открыта страница логина
   test-data: |
-    Логин = Alivedead
-    Пароль = 12345
+    Логин = hexlet
+    Пароль = badpass
   steps:
     - Ввести логин
     - Ввести пароль
